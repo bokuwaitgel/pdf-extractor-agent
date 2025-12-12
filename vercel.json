@@ -1,0 +1,11 @@
+{
+    "version": 2,
+    "builds": [
+        {  "config": { "buildCommand": "python -m prisma generate"}, "use":"@vercel/python" }
+        ,
+        { "src": "src/api.py", "use": "@vercel/python" }
+    ],
+    "routes": [
+        { "src": "/(.*)", "dest": "src/api.py" }
+    ]
+}
