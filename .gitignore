@@ -132,3 +132,4 @@ uploads/
 
 # Prisma (if generated locally, but usually not)
 # prisma/prisma/
+.vercel
